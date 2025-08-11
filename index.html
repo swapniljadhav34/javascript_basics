@@ -4,22 +4,117 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-
+    
+    <link href="ccs/style.css" rel="stylesheet">
+    <style >
+        
     </style>
-    <script>
-
+    <script src="js/fatArrow.js">
+        
     </script>
 </head>
 <body>
     <div id="text1"> Swapnil Jadhav</div>
     <div id="text2"> How are you </div>
+    <div class="box"></div>
     
 
     <script>
         document.getElementById("text1").innerHTML="Samokian 50";
         document.getElementById("text2").innerHTML="Great Thanks";
         console.log(2+2+6);
+
+        var a=10; //variable declaration and initian'
+
+        var b;//variable initialization
+        b= 30;//varible declairation
+
+        const c= 50; //constant always is declaired and initiated.
+
+        console.log(a+b+c) //<-Expression
+
+        //function Defination 
+        function addName (name,name2) {
+            console.log ( "Hi How are you " + name);
+
+            //function calling for name2 in function addName
+            askSpouse ("How is your wife " + name2);
+        };
+
+        //Function calling
+
+        addName("Swapnil", "Prajakta");
+
+        //function Defination 
+        function askSpouse(name2){
+            console.log (name2)
+        }
+
+        //function declaration
+
+        function sum(s1, s2){
+
+            return s1+ s2;
+
+        }
+
+        // Function calling, storing value of sum in "var sum1" value for return 
+        var sum1=sum(2,5)
+
+        console.log (sum1)
+
+        function substraction(sub1, sub2){
+            
+            return sub1 -sub2
+
+        }
+
+        function multiply(m1, m2){
+            return m1 * m2
+        }
+
+        // function calling by nesting of functions ,funtion can be used as function attributs or parameters. to other funtion or same function 
+
+        var exp1= sum (multiply(5,8), substraction (7,1))
+        console.log (exp1)
+
+        var exp2= multiply(2, sum (sum(3,7), substraction(multiply(4,8),sum(100,2))));
+        console.log (exp2)
+
+
+        /* Array syntex var arrayName= [element1,element2......]
+                            arrayName1=[index0,index1,index2...]
+        
+        */
+
+        var nameOfmembers= ["Swapnil", "Prajakta","Avdhoot", "Meena", "Babasaheb"]
+
+        //function declaration with direct array
+
+        function sayHello(arrayName){
+
+            /*array length starts from 1 so, -1 is added to length or else it will return "undefined" or directly giving "<" can work
+            For loop syntax
+            for (initiallization ; condition; increament or decrement){......}
+            */
+            for (let a=0; a<=(arrayName.length-1);a++){
+                console.log("Hi "+ arrayName[a]+ ", How are you ?")
+            }
+
+        }
+
+        //function calling inserting array
+        sayHello(nameOfmembers)
+
+        /*fat arrow /Arrow function
+        Syntax
+        let functionName = () => {......}
+
+        refer linking and fatarrow.js
+        
+        */
+
+
     </script>
 </body>
 </html>

@@ -1,0 +1,32 @@
+git init
+git remote add origin https://github.com/swapniljadhav34/javascript_basics.git
+git add .
+git commit -m "your messege"
+git push origin master
+
+///to check current branch///
+git branch
+
+//to create new branch and add switch to branch ///
+
+git checkout -b "Branch name with no space"
+
+//assignement operator works 
+
+left <- right 
+
+///to check which repository is being used ///
+git remote -v
+
+///variable rules ///
+functions and variable ==camelCase
+classes ==PascalCase
+contants=UPPER CASE
+
+//to check log files of git//
+
+git log
+
+//change the branch 
+
+git checkout branchname 
