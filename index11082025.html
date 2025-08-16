@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+    <script>
+
+    </script>
+</head>
+<body>
+
+    <script>
+        //Deep nested JS objects {name:property, name1:property1, }---just like dictionary in ppython
+
+        var familyTree= [
+                         {
+                            father: 'Babasaheb',
+                            mother:'Meena',
+                            son: 
+                                {
+                                    name:'Swapnil',
+                                    Hobbies:['programing','learning','reading']
+                                },
+                            sister: ['Swapnali','Sonal']
+
+                        },
+                        {
+
+                            father:'Bhausaheb',
+                            mother: 'Sunita',
+                            son:
+                                [{
+                                name:'Shubham',
+                                Hobbies:['Stockmarket', 'Cricket']
+                                }],
+                            sister:['Pinky']
+                          }
+                        ]
+        for (var x=0; x < familyTree.length;x++){
+
+            var baba= familyTree[x].father
+
+            if (baba=="Babasaheb"){
+                console.log(familyTree[x].mother)
+
+            }
+        }
+
+        //Types of for loops for (singular of prural or "elment of array" )
+        let alphatbets =['A','B','C', 'D','E', 'F']
+
+        for (alphatbet of alphatbets){
+
+            console.log(alphatbet)
+        }
+        
+        //for each loop loop is written like this array.forEach (element => { console.log (element)})
+
+         let numbers =['1','2','3', '4','5', '6']
+            
+         numbers.forEach(number => {
+
+            console.log ("This is "+ number)
+            
+         });
+
+         //Object of function is (property: vlue and function can also be included)
+
+         let myCompany ={
+                        firstCompany: "Unichem",
+
+                        firstCompanyFunction:function(){
+                            console.log (this.firstCompany)
+
+                        },
+                        secondCompany:"Emcure",
+                        secondCompanyFunction: function(){
+                            console.log (this.secondCompany)
+                        },
+
+                        insturments: ['HPLC', 'GC', 'UV', 'ZETA SIZER', 'IC', 'IR'],
+
+                        insturmentFunction: function(){
+
+                            
+                            for (instrument of this.insturments){
+                                console.log ('I have used instrument' + instrument)
+                            }
+                        }
+
+
+
+                         }
+        myCompany.firstCompanyFunction();
+        myCompany.secondCompanyFunction();
+        myCompany.insturmentFunction();
+        
+
+    </script>
+</body>
+</html>
