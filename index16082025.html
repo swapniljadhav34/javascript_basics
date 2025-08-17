@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .bulb {
+                width: 400px;
+                height: 400px;
+                margin: auto;
+                text-align:center;
+                
+        }
+        .buttongroup{
+            text-align:center;
+            
+            
+            
+            
+        }
+
+        .myFan{
+           
+            width: 300px;
+            height: 300px;
+            margin: auto;
+            background-image:url('img/fan.png');
+            background-repeat: no-repeat;
+            background-position-x: 6px;
+            background-position-y: -6px;
+            background-size: cover;
+            animation: myFan 0.5s linear infinite;
+            
+            animation-play-state: paused;
+            
+
+        }
+        @keyframes myFan {
+
+            0% { transform: rotateZ(0deg);
+
+            }
+            100% {transform: rotateZ(360deg);}
+            
+        }
+
+    </style>
+    <script>
+
+        let clickMe =(state)=>{
+            // alert(state);
+
+            if (state=='on'){
+                            document.getElementById('bimg').setAttribute('src', 'img/yellowbulb.png')
+                            document.body.style.backgroundColor='#fef8b0'
+                            }
+            else            {document.getElementById('bimg').setAttribute('src', 'img/bluebulb.png')
+                            document.body.style.backgroundColor='#c3f9fd'
+                            }
+            
+        }
+
+        function animator (aniState, secs=''){
+            document.getElementById('myfann').style.animationPlayState=aniState
+            document.getElementById('myfann').style.animationDuration= secs
+        }
+
+        function fanSpeed(state){
+                                    if(state=='off'){
+                                        animator('paused')
+                                    }
+                                    else if (state=='1') {
+                                        animator('running', '1000ms')
+                                    } 
+                                    else if (state=='2') {
+                                        animator('running', '500ms')  
+                                    }
+                                    else{
+                                        animator('running', '200ms')
+                                        }
+                                }
+        
+    </script>
+</head>
+
+<body>
+    <div class="bulb">
+        <button onclick="clickMe ('on')"> ON</button>
+        <img id="bimg" width=200 src="img/bluebulb.png">
+        <button onclick="clickMe ('off')">OFF</button>
+    </div>
+
+    <div class="myFan" id="myfann">  
+    </div>
+      <div class="buttongroup">
+            <button onclick="fanSpeed('off')">OFF</button>
+            <button onclick="fanSpeed('1')">1</button>
+            <button onclick="fanSpeed('2')">2</button>
+            <button onclick="fanSpeed('3')">3</button>
+        </div>
+   
+
+
+
+
+    <script>
+        
+
+    </script>
+</body>
+</html>
