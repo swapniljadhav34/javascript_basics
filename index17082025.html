@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model</title>
+    <style>
+
+    </style>
+    <script>
+
+    </script>
+    
+</head>
+<body>
+    <h4> Area of Triangle </h4>
+
+    <form onsubmit=" return mySubmit()">
+        <label for="firstValue">First Value </label><br>
+        <input type="text" name="firstValue", placeholder="Width of Triangle"><br>
+        <lable for ="secondValue">Second Value: </lable><br>
+        <input date-secval="secval" type="text" name="secondValue", placeholder="Height of Triangle"><br>
+        <input type="submit" value="submit">
+    </form>
+    <lable id="result" for="result"> Result: </lable>
+
+
+    <script>
+        let myQuerySelector= (selector)=>{
+
+            return document.querySelector(selector).value
+        }
+        let mySubmit =()=>{
+            var firstVal= myQuerySelector('[name="firstValue"]')
+            var secondVal = myQuerySelector('[date-secval="secval"]')
+            var result= 0.5 * parseInt(firstVal) * parseInt(secondVal)
+            
+            document.getElementById ('result').innerHTML= "Result: "+ result
+            return false;
+        }
+    </script>
+</body>
+</html>
