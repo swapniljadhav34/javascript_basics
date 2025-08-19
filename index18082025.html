@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>create page with pure js</title>
+    <style>
+
+    </style>
+    <script>
+
+    </script>
+</head>
+<body>
+    
+
+    <script>
+        //create emement 
+        var h= document.createElement('header')
+        var n= document.createElement('nav')
+        var as= document.createElement('aside')
+        var ss= document.createElement ('section')
+        var as1= document.createElement('aside')
+        var fot= document.createElement('footer')
+        var sdiv= document.createElement ('div')
+        
+        //set attribute 
+        h.setAttribute('class', 's_header')
+        as.setAttribute('id','s_aside_1')
+        as1.setAttribute ('id', 's_aside_2')
+        sdiv.setAttribute ('class', 's_div')
+
+        //append elment
+        document.body.appendChild(h)
+        document.body.appendChild(n)
+        document.body.appendChild(as)
+        document.body.appendChild(ss)
+        document.body.appendChild(as1)
+        document.body.appendChild (fot)
+        document.querySelector('section').appendChild(sdiv)
+
+
+        // //access element by class selector which returns list of element (additional way )
+        // var s_header = document.getElementsByClassName('s_header')[0]
+        // var s_nav=document.getElementsByTagName ('nav')[0]
+        // var s_aside1 = document.querySelector("[id= 's_aside_1']")
+        // var s_section= document.querySelector ('section')
+        // var s_aside2= document.getElementById ('s_aside_2')
+        // var s_footer= document.getElementsByTagName ('footer')[0]
+        var s_div =document.getElementsByClassName ('s_div')[0]
+
+        console.log (s_div)
+        
+
+        
+        //Aleternativly this can be done directly using created element refer only header for that 
+        h.innerHTML="Header"
+        h.style.backgroundColor= "green"
+        h.style.width='100%'
+        h.style.height='150px'
+        h.style.textAlign='center'
+        h.style.fontSize= '5em'
+        h.style.lineHeight ='150px'
+
+        n.innerHTML="Navigation"
+        n.style.backgroundColor= "blue"
+        n.style.width='100%'
+        n.style.height='150px'
+        n.style.textAlign='center'
+        n.style.fontSize= '5em'
+        n.style.lineHeight ='150px'
+
+        as.innerHTML="Aside1"
+        as.style.backgroundColor= "#d3e3fd"
+        as.style.display ='inline-block'
+        as.style.width='25%'
+        as.style.height='500px'
+        as.style.textAlign='center'
+        as.style.fontSize= '5em'
+        as.style.lineHeight ='500px'  
+
+       ss.innerHTML="Section"
+       ss.style.display ='inline-block'
+       ss.style.backgroundColor= "#f96109"
+       ss.style.width='50%'
+       ss.style.height='500px'
+       ss.style.textAlign='center'
+       ss.style.fontSize= '5em'
+       ss.style.lineHeight ='500px' 
+
+        as1.innerHTML="Aside2"
+        as1.style.display ='inline-block'
+        as1.style.backgroundColor= "#d3e3fd"
+        as1.style.width='25%'
+        as1.style.height='500px'
+        as1.style.textAlign='center'
+        as1.style.fontSize= '5em'
+        as1.style.lineHeight ='500px' 
+
+        fot.innerHTML="Footer"
+        fot.style.backgroundColor= "violet"
+        fot.style.width='100%'
+        fot.style.height='150px'
+        fot.style.textAlign='center'
+        fot.style.fontSize= '5em'
+        fot.style.lineHeight ='150px'
+    
+
+
+
+        
+
+        
+
+
+    
+
+    </script>
+</body>
+</html>
