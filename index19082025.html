@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model</title>
+
+</head>
+<body>
+    
+    <script>
+      var h=document.createElement('header')
+      h.setAttribute('class', 's_header')
+      h.innerHTML='Header'
+      h.style.backgroundColor='yellow'
+      h.style.width="100%"
+      h.style.height="150px"
+      h.style.textAlign= 'center'
+      h.style.fontSize= '3em'
+
+      var main = document.createElement ('div')
+      main.setAttribute('class', 's_main')
+      main.innerHTML='Main'
+      main.style.backgroundColor='brown'
+      main.style.width="100%"
+      main.style.height="150px"
+      main.style.textAlign= 'center'
+      main.style.fontSize= '3em'
+      main.style.lineHeight= '150px'
+
+      var button = document.createElement ('button')
+      button.innerHTML= 'Click Me !'
+      button.addEventListener('click', ()=>{
+            alert ("I am clicked")
+
+      })
+
+      main.appendChild(button)
+
+
+      document.body.appendChild(h)
+      document.body.appendChild(main)
+
+
+    </script>
+</body>
+</html>
